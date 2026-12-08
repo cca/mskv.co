@@ -1,0 +1,15 @@
+{
+  "name": "mskv-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "download": "node lib/download.mjs",
+    "rewrite": "node lib/rewrite.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "playwright": "^1.65.1"
+  }
+}
